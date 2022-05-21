@@ -5,5 +5,4 @@
 
 # 작업규칙
  - [[Contribute]]
- - [브랜치 네이밍](#Branch-naming.md)
- - [커밋 컨벤션](#Commit-convention.md)
+ - [[Commit Convention]]
