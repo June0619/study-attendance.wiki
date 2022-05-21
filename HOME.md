@@ -4,6 +4,6 @@
 3. 컨플루언스가 없어서 그냥 여기서 규칙 정하겠음
 
 # 작업규칙
- - [기여방법](#Contribute.md)
+ - [기여방법](https://github.com/June0619/study-attandance/wiki/Contribute)
  - [브랜치 네이밍](#Branch-naming.md)
  - [커밋 컨벤션](#Commit-convention.md)
