@@ -5,5 +5,6 @@
 
 # 작업규칙
  - [기여방법](https://github.com/June0619/study-attandance/wiki/Contribute)
+ - [[Contribute]]
  - [브랜치 네이밍](#Branch-naming.md)
  - [커밋 컨벤션](#Commit-convention.md)
